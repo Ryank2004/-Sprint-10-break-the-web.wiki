@@ -55,4 +55,7 @@ Bij deze test kijk ik of de website kan gebruikt worden door iemand die geen mui
 
 <img width="500" alt="Screenshot 2024-04-16 at 14 09 16" src="https://github.com/Ryank2004/-Sprint-9-break-the-web/assets/25478764/0d518f88-a22b-4276-a564-5113d49e524c">
 
+
 Het valt me gelijk op dat eer geen focus state is voor de navigatiebar. Linksonder in mijn scherm zie ik wel dat ik gefocust ben op een item alleen krijg ik geen visuele feedback. Ik ben dus een paar keer aan het tabben terwijl er dan "niets" gebeurt. Na door de navigatiebar te zijn getabt scrolt de website naar beneden en heeft weer geen duidelijke focus state. De website is dus niet toegankelijk voor mensen met een handicap of met andere redenen dat ze hun muis/trackpad niet kunne gebruiken.
+
+Dit kan je fixen door een duidelijke focus state te maken.
