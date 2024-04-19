@@ -57,5 +57,7 @@ Bij deze test kijk ik of de website kan gebruikt worden door iemand die geen mui
 
 
 Het valt me gelijk op dat eer geen focus state is voor de navigatiebar. Linksonder in mijn scherm zie ik wel dat ik gefocust ben op een item alleen krijg ik geen visuele feedback. Ik ben dus een paar keer aan het tabben terwijl er dan "niets" gebeurt. Na door de navigatiebar te zijn getabt scrolt de website naar beneden en heeft weer geen duidelijke focus state. De website is dus niet toegankelijk voor mensen met een handicap of met andere redenen dat ze hun muis/trackpad niet kunne gebruiken.
+Dit is erg slecht van hun aangezien een groot deel van hun klanten bejaard is. Het percentage van mensen die geen muis/trackpad kan gebruiken is dan groter dan normaal.
 
-Dit kan je fixen door een duidelijke focus state te maken.
+Het is erg belangrijk dat ze dit oplossen.
+Dit kan je doen door een duidelijke focus state te maken.
